@@ -25,6 +25,7 @@ python main.py ./documents python search
 ```
 
 Each result prints its numeric score followed by the matching filename. Only direct `.txt` files are indexed.
+Queries with no indexed terms produce no result rows.
 
 ## How it works
 
